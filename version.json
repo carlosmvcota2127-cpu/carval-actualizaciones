@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "fecha": "2026-12-24",
-  "sha256": "75b8edd40dec1b1a7ce27e679abff53f33e5a7ac9bdcc41fc4fd3261fd2c5fd1",
-  "bytes": 51563070,
+  "sha256": "2da3588f038d22355fd4b3c7c10821293f774e0edeb3ec1f59a0249013bc5adb",
+  "bytes": 51563170,
   "notas": [
-    "Las versiones nuevas llegan solas: aparecen en Ajustes y se instalan con un botón",
-    "Modo oscuro, vista sencilla y dientes redibujados"
+    "Carval ya no deja ocupada su carpeta: al cerrarlo se puede mover o borrar",
+    "Al actualizar solo se guarda el programa anterior; los más viejos se quitan solos"
   ]
 }

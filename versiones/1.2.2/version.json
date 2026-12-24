@@ -1,0 +1,10 @@
+{
+  "version": "1.2.2",
+  "fecha": "2026-12-24",
+  "sha256": "2da3588f038d22355fd4b3c7c10821293f774e0edeb3ec1f59a0249013bc5adb",
+  "bytes": 51563170,
+  "notas": [
+    "Carval ya no deja ocupada su carpeta: al cerrarlo se puede mover o borrar",
+    "Al actualizar solo se guarda el programa anterior; los más viejos se quitan solos"
+  ]
+}
